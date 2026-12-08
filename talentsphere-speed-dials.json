@@ -2,21 +2,12 @@
   "banner": {
     "imageUrl": "https://phumphreyNEW-302.github.io/talentsphere-speed-dials/banners/current.gif?v=20261027T212826Z",
     "linkUrl": "",
-    "mode": "text",
-    "segments": [
-      {
-        "color": "#003b73",
-        "text": "\ud83d\udcc5"
-      },
-      {
-        "color": "#087443",
-        "text": "Next Business Update - November 19th, 2 pm EST."
-      }
-    ],
-    "text": "\ud83d\udcc5Next Business Update - November 19th, 2 pm EST.",
-    "updatedAt": "2026-11-16T03:06:02.006731Z"
+    "mode": "none",
+    "segments": [],
+    "text": "",
+    "updatedAt": "2026-12-08T21:04:25.338526Z"
   },
-  "generatedAt": "2026-11-16T03:06:02.006627Z",
+  "generatedAt": "2026-12-08T21:04:25.338469Z",
   "group": "TalentSphere",
   "speedDials": [
     {
